@@ -82,6 +82,10 @@ ul.big {
   line-height: 1.8;
 }
 
+.big a {
+    text-decoration: none;
+}
+
 a.back-to-top {
 	display: none;
 
